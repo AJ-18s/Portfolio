@@ -1,5 +1,5 @@
 # 🌐 AJ's Portfolio
-  
+ 
 This portfolio is designed to highlight my skills, projects, and professional background in a clean, responsive, and engaging format.
 
 ---
