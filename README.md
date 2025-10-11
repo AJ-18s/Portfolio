@@ -1,6 +1,5 @@
 # 🌐 AJ's Portfolio
-
-Welcome to **AJ’s Portfolio** — a personal developer website that showcases my work, experience, and passion for creating impactful digital solutions.  
+  
 This portfolio is designed to highlight my skills, projects, and professional background in a clean, responsive, and engaging format.
 
 ---
@@ -38,6 +37,7 @@ The layout emphasizes minimalism, responsiveness, and accessibility.
 ├── index.html          # Main HTML file
 ├── style.css           # Custom styling for layout and components
 ├── script.js           # JS logic (form handling, interactivity, etc.)
+├── particle.js         # Handle particle and hovering effects
 └── assets/             # (Optional) Folder for images, icons, etc.
 ```
 
@@ -50,18 +50,6 @@ The layout emphasizes minimalism, responsiveness, and accessibility.
 ✅ **Interactive Contact Form** – Allows direct email communication.  
 ✅ **Sectioned Content** – Each area (About, Projects, Experience) is clearly defined for readability.  
 ✅ **Accessible & SEO-Ready** – Includes metadata, semantic structure, and ARIA attributes.
-
----
-
-## 📸 Preview
-
-**Sections Included:**
-1. **Hero Section** — Greeting and role title (“Creative Developer & AI Engineer”).  
-2. **About Me** — Personal intro and skill tags.  
-3. **Featured Projects** — Four project cards with tech stacks.  
-4. **Experience** — Internship at *Mahat Labs* with description.  
-5. **Contact** — Contact form and social links (GitHub, LinkedIn, Email).  
-6. **Footer** — Copyright and social icons.
 
 ---
 
@@ -111,7 +99,8 @@ You can easily host this site using:
 
 ## 🧩 Future Enhancements
 
-- [ ] Add smooth scroll animations using JavaScript or GSAP.  
+- [ ] Add even more smoother and scrolling animations using JavaScript or GSAP.
+- [ ] Ensure Type saftey by refactoring through Typescript
 - [ ] Integrate a backend for real-time contact form submissions.  
 - [ ] Add a dark/light theme toggle.  
 - [ ] Improve project filtering and interactive previews.  

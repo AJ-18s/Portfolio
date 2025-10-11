@@ -34,9 +34,9 @@ body {
 }
 
 .section-header.light .section-title {
-  background: none !important;
-  -webkit-text-fill-color: #ffffff !important;
-  color: #ffffff !important;
+    background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
+    color: #ffffff !important;
 }
 
 .section-header.light .section-label {
@@ -420,8 +420,8 @@ section:nth-child(even) {
 }
 
 .profile-img {
-    width: 250px;
-    height: 250px;
+    width: 300px;
+    height: 300px;
     border-radius: 50%;
     background: linear-gradient(135deg, #667eea, #764ba2);
     padding: 5px;
@@ -438,6 +438,14 @@ section:nth-child(even) {
     justify-content: center;
     font-size: 5rem;
     color: white;
+}
+
+.profile-img-file {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
 }
 
 .about-text {
@@ -496,13 +504,41 @@ section:nth-child(even) {
 }
 
 .project-img {
-    height: 200px;
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 4rem;
-    color: white;
+  height: 200px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: whitesmoke;
+  overflow: hidden;
+  position: relative;
+}
+
+/*Image as decorative background*/
+/* .project-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.25), rgba(0,0,0,0.45));
+  pointer-events: none;
+  z-index: 1;
+} */
+
+.project-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.project-content {
+  padding: 2rem;
+  position: relative;
+  z-index: 2;
+  background: white;
 }
 
 .project-card:nth-child(2) .project-img {
@@ -693,108 +729,142 @@ footer {
 
 /* Modal overlay & box */
 .site-modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.6);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  padding: 20px;
-  -webkit-overflow-scrolling: touch;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+    -webkit-overflow-scrolling: touch;
 }
 
 /* Modal box */
 .site-modal {
-  position: relative;
-  background: #fff;
-  color: #111;
-  border-radius: 14px;
-  padding: 32px 24px 28px;
-  width: 100%;
-  max-width: 380px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-  font-family: 'Inter', sans-serif;
-  animation: modal-pop 0.18s ease both;
-  text-align: center;
+    position: relative;
+    background: #fff;
+    color: #111;
+    border-radius: 14px;
+    padding: 32px 24px 28px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    font-family: 'Inter', sans-serif;
+    animation: modal-pop 0.18s ease both;
+    text-align: center;
 }
 
 @keyframes modal-pop {
-  from { opacity: 0; transform: translateY(10px) scale(0.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 /* Top-right close X */
 .btn-close {
-  position: absolute;
-  top: 10px;
-  right: 12px;
-  background: none;
-  border: none;
-  font-size: 22px;
-  line-height: 1;
-  font-weight: 600;
-  color: #666;
-  cursor: pointer;
-  padding: 6px;
-  border-radius: 8px;
-  transition: color 0.15s ease, background 0.15s ease;
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    line-height: 1;
+    font-weight: 600;
+    color: #666;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 8px;
+    transition: color 0.15s ease, background 0.15s ease;
 }
-.btn-close:hover { color: #000; background: rgba(0,0,0,0.03); }
+
+.btn-close:hover {
+    color: #000;
+    background: rgba(0, 0, 0, 0.03);
+}
 
 /* Full-width Mail button */
 .btn-mail {
-  display: block;
-  width: 100%;
-  border: none;
-  outline: none;
-  border-radius: 8px;
-  background: linear-gradient(180deg, #0e76a8, #0b5d86);
-  color: #fff;
-  font-weight: 700;
-  padding: 12px 0;
-  text-align: center;
-  text-decoration: none;
-  transition: filter 0.2s ease, transform 0.08s ease;
-  margin-top: 12px;
+    display: block;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #0e76a8, #0b5d86);
+    color: #fff;
+    font-weight: 700;
+    padding: 12px 0;
+    text-align: center;
+    text-decoration: none;
+    transition: filter 0.2s ease, transform 0.08s ease;
+    margin-top: 12px;
 }
-.btn-mail:hover { filter: brightness(0.93); transform: translateY(-1px); }
 
-.btn-mail span:first-child { margin-right: 8px; display: inline-block; vertical-align: middle; }
+.btn-mail:hover {
+    filter: brightness(0.93);
+    transform: translateY(-1px);
+}
 
-.site-modal h2 { margin: 0 0 8px; font-size: 20px; }
-.site-modal p { margin: 0 0 12px; font-size: 14px; color: #444; }
+.btn-mail span:first-child {
+    margin-right: 8px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.site-modal h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.site-modal p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: #444;
+}
 
 /* small accessibility focus outline */
-.site-modal :focus { outline: none; box-shadow: 0 0 0 4px rgba(14,118,168,0.08); }
+.site-modal :focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(14, 118, 168, 0.08);
+}
 
 
 
 /* particles canvas in hero */
 .hero {
-  position: relative; /* already set but keep it explicit */
-  overflow: hidden;   /* ensure particles clipped */
+    position: relative;
+    /* already set but keep it explicit */
+    overflow: hidden;
+    /* ensure particles clipped */
 }
 
 /* canvas sits inside hero, behind content but above background shapes */
 .hero-canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  display: block;
-  z-index: 0;             /* behind hero-content which is z-index:2 below */
-  pointer-events: none;   /* allow clicks through — we'll listen on .hero element */
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 0;
+    /* behind hero-content which is z-index:2 below */
+    pointer-events: none;
+    /* allow clicks through — we'll listen on .hero element */
 }
 
 /* ensure hero content is above particles */
 .hero-content {
-  position: relative;
-  z-index: 2;
+    position: relative;
+    z-index: 2;
 }
 
 /* if your pseudo background circles need to remain visible, keep them under content */
 .hero::before,
 .hero::after {
-  z-index: 1;
+    z-index: 1;
 }
