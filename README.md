@@ -103,7 +103,8 @@ You can easily host this site using:
 - [ ] Ensure Type saftey by refactoring through Typescript
 - [ ] Integrate a backend for real-time contact form submissions.  
 - [ ] Add a dark/light theme toggle.  
-- [ ] Improve project filtering and interactive previews.  
+- [ ] Improve project filtering and interactive previews.
+- [ ] Replace simple CAPTCHA with Google reCAPTCHA v2
 
 ---
 

@@ -244,6 +244,21 @@
               </div>
 
             </div>
+
+            <br>
+
+            <!-- Resume -->
+            <div class="contact-method">
+              <div class="contact-icon">
+                <!-- Fallback icon with pulse animation -->
+                <img src="assets/resume.svg" width="30" height="30" alt="Resume" class="pulse-icon"
+                  onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 48 48&quot;><style>@keyframes pulse{0%{transform:scale(1);opacity:1}50%{transform:scale(1.1);opacity:0.7}100%{transform:scale(1);opacity:1}}.pulse{animation:pulse 2.5s infinite ease-in-out;transform-origin:center;}</style><g class=&quot;pulse&quot;><path fill=&quot;%231e88e5&quot; d=&quot;M12 2h24v44H12z&quot;/><path fill=&quot;%23fff&quot; d=&quot;M24 6v12h12&quot;/></g></svg>';">
+              </div>
+              <div class="contact-details">
+                <button id="resumeBtn" class="resume-btn decorated-btn">View Resume</button>
+              </div>
+            </div>
+
           </div>
         </div>
 
@@ -273,6 +288,16 @@
     </div>
   </section>
   <!-- End -->
+
+  <!-- Captcha Modal -->
+  <div id="captchaModal" class="captcha-modal hidden">
+    <div class="captcha-box">
+      <h3>Verification</h3>
+      <p id="captchaPrompt">Select the robot icon to verify</p>
+      <div id="captchaGrid" class="captcha-grid"></div>
+      <button id="captchaClose" class="close-btn">Cancel</button>
+    </div>
+  </div>
 
   <footer>
     <p>&copy; 2025 Crafted with Passion and Code.</p>
@@ -312,8 +337,9 @@
     </div>
   </footer>
 
-  <script src="particle.js" defer></script>
-  <script src="script.js"></script>
+  <script src="js/particle.js" defer></script>
+  <script src="js/script.js"></script>
+  <script src="js/captcha.js"></script>
 </body>
 
 </html>

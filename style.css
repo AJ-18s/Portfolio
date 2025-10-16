@@ -504,15 +504,15 @@ section:nth-child(even) {
 }
 
 .project-img {
-  height: 200px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 4rem;
-  color: whitesmoke;
-  overflow: hidden;
-  position: relative;
+    height: 200px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: whitesmoke;
+    overflow: hidden;
+    position: relative;
 }
 
 /*Image as decorative background*/
@@ -526,19 +526,19 @@ section:nth-child(even) {
 } */
 
 .project-img img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
 
 .project-content {
-  padding: 2rem;
-  position: relative;
-  z-index: 2;
-  background: white;
+    padding: 2rem;
+    position: relative;
+    z-index: 2;
+    background: white;
 }
 
 .project-card:nth-child(2) .project-img {
@@ -867,4 +867,187 @@ footer {
 .hero::before,
 .hero::after {
     z-index: 1;
+}
+
+/* Captcha Modal */
+.captcha-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.hidden {
+    display: none;
+}
+
+.captcha-box {
+    background: #fff;
+    color: #111;
+    border-radius: 16px;
+    padding: 20px 30px;
+    max-width: 340px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.3s ease;
+}
+
+.captcha-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.captcha-item {
+    font-size: 2rem;
+    margin: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    background: #f0f0f0;
+    user-select: none;
+}
+
+.captcha-item.hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.captcha-grid.shake {
+    animation: shake 0.5s;
+}
+
+.shake {
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    50% {
+        transform: translateX(5px);
+    }
+
+    75% {
+        transform: translateX(-5px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.captcha-refresh {
+    margin-top: 12px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #42a5f5, #1e88e5);
+    color: #fff;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.captcha-refresh:hover {
+    transform: scale(1.05);
+}
+
+.close-btn {
+    background: #e33;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background: #c22;
+}
+
+.resume-btn {
+    background: #0e4edb;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.resume-btn:hover {
+    background: #156ef5;
+}
+
+.pulse-icon {
+    animation: pulse 2.5s infinite ease-in-out;
+    transform-origin: center;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Decorated Resume Button */
+.decorated-btn {
+    background: linear-gradient(135deg, #1e88e5, #42a5f5);
+    border: none;
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.decorated-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
 }
