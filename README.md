@@ -36,9 +36,11 @@ The layout emphasizes minimalism, responsiveness, and accessibility.
 📁 Portfolio/
 ├── index.html          # Main HTML file
 ├── style.css           # Custom styling for layout and components
-├── script.js           # JS logic (form handling, interactivity, etc.)
-├── particle.js         # Handle particle and hovering effects
-└── assets/             # (Optional) Folder for images, icons, etc.
+├── js/
+|   ├── captcha.js      # Simple captcha like interface
+|   ├── particle.js     # Simple particle background handles particle and hovering effects
+|   ├── script.js       # JS logic (form handling, interactivity, etc.)
+└── assets/             # Folder for images, icons, etc.
 ```
 
 ---
@@ -50,17 +52,6 @@ The layout emphasizes minimalism, responsiveness, and accessibility.
 ✅ **Interactive Contact Form** – Allows direct email communication.  
 ✅ **Sectioned Content** – Each area (About, Projects, Experience) is clearly defined for readability.  
 ✅ **Accessible & SEO-Ready** – Includes metadata, semantic structure, and ARIA attributes.
-
----
-
-## 🧠 Developer Information
-
-**👨‍💻 Developer:** AJ Shruthiswaran  
-**📍 Location:** Tamil Nadu, India  
-**📧 Email:** [ajshruthiswaran2003@gmail.com](mailto:ajshruthiswaran2003@gmail.com)  
-**🔗 Links:**  
-- [LinkedIn](https://www.linkedin.com/in/aj18s)  
-- [GitHub](https://github.com/AJ-18s)
 
 ---
 
