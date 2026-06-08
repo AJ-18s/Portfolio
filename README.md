@@ -1,110 +1,36 @@
-# 🌐 AJ's Portfolio
- 
-This portfolio is designed to highlight my skills, projects, and professional background in a clean, responsive, and engaging format.
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
----
+## Getting Started
 
-## 🚀 Overview
+First, run the development server:
 
-This website serves as my **personal developer portfolio**, built using **HTML, CSS, and JavaScript**.  
-It includes sections like:
-- **Home** – Introduction and quick contact CTA.  
-- **About** – Overview of my background, skills, and philosophy.  
-- **Projects** – Highlights of selected projects across web and mobile technologies.  
-- **Experience** – Professional journey and key responsibilities.  
-- **Contact** – Get in touch directly via email or form submission.
-
-The layout emphasizes minimalism, responsiveness, and accessibility.
-
----
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-|-----------|--------------|
-| **Frontend** | HTML5, CSS3, JavaScript |
-| **Styling** | Custom CSS (no frameworks used) |
-| **Fonts** | [Google Fonts – Inter](https://fonts.google.com/specimen/Inter) |
-| **Icons** | Custom SVGs + [Icons8](https://icons8.com) |
-| **Hosting (optional)** | GitHub Pages / Netlify / Vercel |
-
----
-
-## 📂 Project Structure
-
-```
-📁 Portfolio/
-├── index.html          # Main HTML file
-├── style.css           # Custom styling for layout and components
-├── js/
-|   ├── captcha.js      # Simple captcha like interface
-|   ├── particle.js     # Simple particle background handles particle and hovering effects
-|   ├── script.js       # JS logic (form handling, interactivity, etc.)
-└── assets/             # Folder for images, icons, etc.
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
----
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## ✨ Features
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-✅ **Fully Responsive Layout** – Works seamlessly across devices (mobile, tablet, desktop).  
-✅ **Smooth Navigation** – Scroll-based anchor navigation with a minimal top navbar.  
-✅ **Interactive Contact Form** – Allows direct email communication.  
-✅ **Sectioned Content** – Each area (About, Projects, Experience) is clearly defined for readability.  
-✅ **Accessible & SEO-Ready** – Includes metadata, semantic structure, and ARIA attributes.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
----
+## Learn More
 
-## ⚙️ Local Setup & Usage
+To learn more about Next.js, take a look at the following resources:
 
-1. **Clone this repository**
-   ```bash
-   git clone https://github.com/AJ-18s/portfolio.git
-   ```
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-2. **Navigate into the project directory**
-   ```bash
-   cd portfolio
-   ```
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-3. **Open in browser**
-   ```bash
-   open index.html
-   ```
-   *(Or simply double-click the file to launch it in your browser.)*
+## Deploy on Vercel
 
----
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-## 🌍 Deployment
-
-You can easily host this site using:
-- **GitHub Pages**
-  - Push your project to a GitHub repo.
-  - Go to *Settings → Pages → Deploy from main branch*.
-- **Netlify**
-  - Drag and drop your folder on [Netlify Drop](https://app.netlify.com/drop).
-- **Vercel**
-  - Run `vercel deploy` from the CLI or connect your repo directly.
-
----
-
-## 🧩 Future Enhancements
-
-- [ ] Add even more smoother and scrolling animations using JavaScript or GSAP.
-- [ ] Ensure Type saftey by refactoring through Typescript
-- [ ] Integrate a backend for real-time contact form submissions.  
-- [ ] Add a dark/light theme toggle.  
-- [ ] Improve project filtering and interactive previews.
-- [ ] Replace simple CAPTCHA with Google reCAPTCHA v2
-
----
-
-## 📝 License
-
-This project is **open source** and free to use for personal or educational purposes.  
-Attribution to the original author (AJ Shruthiswaran) is appreciated.
-
----
-
-### 💡 Crafted with Passion and Code ❤️  
-> _“Clean design, clear code, and continuous learning.”_
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
